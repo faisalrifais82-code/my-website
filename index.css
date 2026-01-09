@@ -1,0 +1,101 @@
+/* Reset CSS */
+*  {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+
+}
+body {
+    font-family: Arial,
+     sans-serif;
+    
+
+}
+/* navbar styles */
+.navbar{
+    background-color: #333;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+
+}
+.navbar_logo {
+    font-size: 24px;
+    font-weight: bold;
+
+}
+.navbar_links {
+    list-style: none;
+    display: flex;
+
+}
+.navbar_links li {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+
+}
+.navbar_links a:hover {
+    color: #ddd;
+
+}
+/*mobile menu toggle */
+.navbar-checkbox {
+    display: none;
+
+}
+.navbar-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+
+}
+.bar {
+    height: 3px;
+    width: 25px;
+    background-color: white;
+    margin: 4px 0;
+    transition: 0.4s ;
+
+}
+/* content styles */
+.content {
+    padding: 20px;
+    flex-grow: 1;
+
+}
+/*responsive Desing */
+@media (max-width:768px) {
+
+}
+.navbar_links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+
+}
+.navbar_links li {
+    margin: 10px 0;
+
+}
+.navbar-toggle {
+    display: flex;
+}
+ .navbar-checkbox:checked {
+    +.navbar-toggle +{
+        display: flex;
+    }
+ }
+    
+
+
+
+
+
+
+
+
+    
+
